@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "750947346065",
+    "project_id": "remidipab",
+    "storage_bucket": "remidipab.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:750947346065:android:9b0e60c33456cac20d0130",
+        "android_client_info": {
+          "package_name": "com.example.remidi_pab"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBtdM63t61m4R3sPwnQzM-nZ4b1ixlgLFY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
